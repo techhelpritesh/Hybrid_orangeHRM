@@ -1,0 +1,14 @@
+
+pip install selenium
+pip install pytest
+pip install xlrd==1.2.0
+pip install pytest-html
+pip install pytest-order
+pip install pytest-dependency
+-------import notest----------------------------------
+pip install pytest-html # report purpose
+test_script file open in terminal, run file use this cmand:- pytest -v --html=reports/report.html
+without report use this :- pytest -vs
+-------------------------------------------------------------
+
+
